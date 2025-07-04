@@ -16,7 +16,8 @@ limita la autonomía y eficiencia en el uso de los espacios
 universitarios y representa un obstáculo para una experiencia
 académica y administrativa fluida. 
 ## Objetivos
-### Objetivo general: Desarrollar un sistema portátil de navegación basado en ESP32 que reciba coordenadas desde una aplicación móvil Flutter y proporcione al usuario una guía visual en tiempo real mediante una pantalla LED, facilitando el desplazamiento hacia un destino seleccionado en un mapa interactivo.
+### Objetivo general: 
+Desarrollar un sistema portátil de navegación basado en ESP32 que reciba coordenadas desde una aplicación móvil Flutter y proporcione al usuario una guía visual en tiempo real mediante una pantalla LED, facilitando el desplazamiento hacia un destino seleccionado en un mapa interactivo.
 
 ### Objetivos específicos:
 1. Diseñar una aplicación en Flutter que obtenga la ubicación del usuario, permita seleccionar un destino en el mapa e interactúe con el ESP32 mediante conexión inalámbrica.
