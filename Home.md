@@ -10,7 +10,11 @@ La APP MI Unal es un mapa interactivo de la Universidad Nacional de Colombia que
 
 ## Palabras clave
 Mapa interactivo, accesibilidad, aplicacion movil, flutter, ESP32, GPS.
-## Poster
 ## Banner
+FALTA PONER EL RESULTADO EN EL MEDIO
+![Captura de pantalla 2025-07-04 143213](https://github.com/user-attachments/assets/bb8a606d-5182-4918-a243-bca3674987d6)
+
+## Poster
+
 ## Video
 
