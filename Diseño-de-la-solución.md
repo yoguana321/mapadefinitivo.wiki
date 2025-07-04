@@ -7,3 +7,10 @@
 ![Captura de pantalla 2025-06-26 215630](https://github.com/user-attachments/assets/75204d55-014c-4366-bbb3-385a1a0ab4ec)
 
 ## Impacto ambiental y acciones propuestas de mitigación
+
+### Impacto ambiental
+
+**Generación de residuos electrónicos: **
+Los componentes electrónicos (ESP32, PCB, Batería) tienen una vida útil limitada y pueden convertirse en residuos tóxicos si no se gestionan adecuadamente. Su fabricación también consume recursos no renovables y energía, generando (aunque a baja escala) un impacto ambiental.
+**Proceso de reciclaje: **
+A pesar de haber usado una pequeña cantidad de materiales, al finalizar la vida util del proyecto, puede que dichos residuos electrónicos usados no sean reciclados apropiadamente pues representan hoy en día un reto en el proceso de reutilización. 
