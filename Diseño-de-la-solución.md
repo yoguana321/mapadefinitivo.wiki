@@ -17,3 +17,6 @@ A pesar de haber usado una pequeña cantidad de materiales, al finalizar la vida
 
 ### Acciones propuestas de mitigación.
 
+* Minimización del consumo energético: Configurar el dispositivo para operar con bajo consumo de energía (por ejemplo, usando modos de suspensión del ESP32) y prolongar así la duración de la batería, reduciendo la necesidad de recarga frecuente y el desgaste del sistema.
+
+* Almacenamiento y disposición responsable: Al concluir el uso del dispositivo, asegurar que los componentes electrónicos sean almacenados adecuadamente para su posterior reciclaje, evitando su desecho en basura común. Promover su entrega en puntos de recolección de residuos electrónicos certificados.
