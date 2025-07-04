@@ -1,4 +1,3 @@
-# Contexto
 
 ## Problemática
 En el campus de la Universidad Nacional de Colombia,
