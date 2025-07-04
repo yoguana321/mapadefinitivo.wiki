@@ -1,5 +1,5 @@
 # Mapa interactivo: Mi unal
-## Integrantes:
+## Integrantes
 * Juan Felipe Duran Garrido
 * Miranda Campos Díaz
 * Daniel Felipe Cuesta Paez
